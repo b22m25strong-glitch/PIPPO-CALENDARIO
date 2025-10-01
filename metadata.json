@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Smart Calendar",
+  "description": "An intelligent calendar application that allows you to create, save, edit, and summarize events. Features always-on voice control with a custom wake word, scheduled daily summaries via chat, and the ability to launch programs through voice commands.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
